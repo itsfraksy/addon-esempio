@@ -1,0 +1,24 @@
+{
+  "id": "it.esempio.addon",
+  "version": "1.0.0",
+  "name": "Addon di esempio",
+  "description": "Tre modi per portare un contenuto in Stremio",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "types": [
+    "tv"
+  ],
+  "idPrefixes": [
+    "esempio_"
+  ],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "esempio",
+      "name": "Esempio"
+    }
+  ]
+}

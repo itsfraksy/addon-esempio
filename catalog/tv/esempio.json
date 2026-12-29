@@ -1,0 +1,22 @@
+{
+  "metas": [
+    {
+      "id": "esempio_diretto",
+      "type": "tv",
+      "name": "Video da link diretto",
+      "description": "Big Buck Bunny, film libero della Blender Foundation. Parte dentro Stremio."
+    },
+    {
+      "id": "esempio_youtube",
+      "type": "tv",
+      "name": "Video da YouTube",
+      "description": "Lo stesso film dal canale YouTube di Blender."
+    },
+    {
+      "id": "esempio_sito",
+      "type": "tv",
+      "name": "Sito nel browser",
+      "description": "NASA+, il servizio video gratuito della NASA. Si apre nel browser."
+    }
+  ]
+}

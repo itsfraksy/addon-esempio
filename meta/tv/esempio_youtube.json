@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "id": "esempio_youtube",
+    "type": "tv",
+    "name": "Video da YouTube",
+    "description": "Lo stesso film dal canale YouTube di Blender."
+  }
+}
